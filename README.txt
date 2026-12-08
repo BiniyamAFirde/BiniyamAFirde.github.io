@@ -1,4 +1,4 @@
-# Biniyam Awalachew Firde - Portfolio Website
+#  - Portfolio Website
 
 Welcome to my personal portfolio website! This website showcases my projects in data analysis, machine learning, and visualization.
 
